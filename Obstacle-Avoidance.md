@@ -1,0 +1,2 @@
+# Obstacle Avoidance
+The general idea behind obstacle avoidance is to allow in-game units/characters to navigate around the map and not crash into everything on their way to reaching their destination. 
