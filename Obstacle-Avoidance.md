@@ -15,4 +15,5 @@ with an obstacle, then a target is created that will avoid the collision, and th
 basic seek on this target. Typically, the rays are not infinite. They extend a short distance ahead of
 the character (usually a distance corresponding to a few seconds of movement)."
 
-_An expert on Obstacle Avoidance Steering Algorithms from Miller Text_
+_An excerpt on Obstacle Avoidance Steering Algorithms from Miller Text_
+
