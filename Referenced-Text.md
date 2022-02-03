@@ -1,1 +1,1 @@
-Millington Text - 
+Millington Text - Millington, Ian. Artificial Intelligence for Games. 2nd ed., Morgan Kaufmann Publishers, 2019. 
